@@ -1,0 +1,6 @@
+{
+  "name": "CareRoute AI",
+  "description": "Intelligent home-care nurse route and task optimizer featuring real-time analytics, skill-acuity matching, emergency dispatch rerouting, and offline-first persistence.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
